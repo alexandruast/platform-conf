@@ -7,7 +7,7 @@ checkout_dir:   services/sys-grafana
 
 deploy_profile: S1GENERIC
 
-service_name:   grafana
+service_alias:  grafana
 
 service_listen:     3000
 service_memory:     800

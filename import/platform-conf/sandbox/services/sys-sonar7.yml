@@ -7,7 +7,7 @@ checkout_dir:   community-build
 
 deploy_profile: S1GENERIC
 
-service_name:   sonar
+service_alias:  sonar
 
 service_listen:     9000
 service_memory:     2000
