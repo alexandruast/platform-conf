@@ -5,8 +5,8 @@ scm_branch:     "*/master"
 
 checkout_dir:   complete
 
-build_profile:  gradle4-openjdk8
-# build_profile:  maven35-openjdk8
+build_profile:  maven-jdk25
+# build_profile:  gradle-jdk25
 
 deploy_profile: S1GENERIC
 

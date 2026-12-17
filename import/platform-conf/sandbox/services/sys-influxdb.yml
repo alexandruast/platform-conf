@@ -3,7 +3,7 @@ import_path:    platform/conf/sandbox/services/sys-influxdb
 scm_url:        https://github.com/influxdata/influxdata-docker
 scm_branch:     "*/master"
 
-checkout_dir:   influxdb/1.5
+checkout_dir:   influxdb/1.13
 
 deploy_profile: S1GENERIC
 

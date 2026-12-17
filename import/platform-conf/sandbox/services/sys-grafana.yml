@@ -1,9 +1,9 @@
 import_path:    platform/conf/sandbox/services/sys-grafana
 
-scm_url:        https://github.com/grafana/grafana-docker
+scm_url:        https://github.com/alexandruast/platform-inception
 scm_branch:     "*/master"
 
-checkout_dir:   .
+checkout_dir:   services/sys-grafana
 
 deploy_profile: S1GENERIC
 

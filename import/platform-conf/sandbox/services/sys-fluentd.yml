@@ -1,7 +1,7 @@
 import_path:   "platform/conf/sandbox/services/sys-fluentd"
 
 scm_url:       "https://github.com/alexandruast/platform-inception"
-scm_branch:    "*/devel"
+scm_branch:    "*/master"
 
 checkout_dir:  "services/sys-fluentd"
 
