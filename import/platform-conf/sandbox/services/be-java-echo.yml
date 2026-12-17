@@ -1,7 +1,7 @@
 import_path:    platform/conf/sandbox/services/be-java-echo
 
 scm_url:        "https://github.com/spring-guides/gs-rest-service"
-scm_branch:     "*/master"
+scm_branch:     "*/main"
 
 checkout_dir:   complete
 

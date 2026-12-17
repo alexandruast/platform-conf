@@ -11,6 +11,8 @@ service_alias:  sonar
 
 service_listen:     9000
 service_memory:     2000
+# default heaps peak at ~2.8 GB and get OOM killed at 2000; capped they start in ~110s within it
+service_env:    '[{\"key\":\"SONAR_WEB_JAVAOPTS\",\"value\":\"-Xmx384m -Xms128m\"},{\"key\":\"SONAR_CE_JAVAOPTS\",\"value\":\"-Xmx256m -Xms128m\"},{\"key\":\"SONAR_SEARCH_JAVAOPTS\",\"value\":\"-Xmx384m -Xms384m -XX:MaxDirectMemorySize=128m\"}]'
 
 # service_env:  '[{\"key\":\"SONARQUBE_JDBC_USERNAME\",\"value\":\"sonar\"},{\"key\": \"SONARQUBE_JDBC_PASSWORD\",\"value\":\"welcome1\"},{\"key\":\"SONARQUBE_JDBC_URL\",\"value\":\"jdbc:sqlserver://zerodb.service.consul;databaseName=sonar;integratedSecurity=true\"}]'
 service_args:   '[{\"value\":\"-Dsonar.web.context=/sonar\"},{\"value\":\"-Dsonar.log.level=DEBUG\"}]'
@@ -18,3 +20,4 @@ service_tags:   '[{\"value\":\"urlprefix-/sonar\"}]'
 
 service_hc_proto: http
 service_hc_path:  /sonar/health
+service_hc_grace: 300s
